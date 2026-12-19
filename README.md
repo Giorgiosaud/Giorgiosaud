@@ -78,6 +78,8 @@ I am a fullstack software engineer from Venezuela living in Chile
 
 ## Personal notes
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:START -->
+- [Node 26 and JSON.parse: When try/catch Doesn&#39;t Save You](https://giorgiosaud.io/notebook/node-26-json-parse-try-catch/)
+- [Node 26 y JSON.parse: cuando try/catch no te salva](https://giorgiosaud.io/es/cuaderno/node-26-json-parse-try-catch/)
 - [Four Levels and No @property: How the BPL Design System Wires Its Tokens](https://giorgiosaud.io/notebook/bpl-design-system-token-architecture/)
 - [pnpm 11&#39;s Release-Age Quarantine: Why `pnpm outdated` Hides Versions and Forcing One Punches Holes](https://giorgiosaud.io/notebook/pnpm-minimum-release-age-quarantine/)
 - [Giving My Notebook a WebMCP Interface: Two Read-Only Tools for Browser Agents](https://giorgiosaud.io/notebook/webmcp-notebook-tools/)
@@ -112,8 +114,8 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [bunx vitest vs vitest en scripts de Bun](https://giorgiosaud.io/es/cuaderno/bunx-vitest-vs-vitest-in-bun-scripts/)
 - [Cómo mockear astro:content en Vitest](https://giorgiosaud.io/es/cuaderno/how-to-mock-astro-content-in-vitest/)
 - [Por qué vi.stubEnv no funciona con import.meta.env.DEV](https://giorgiosaud.io/es/cuaderno/import-meta-env-dev-in-vitest/)
-- [Building a Claude API Load Indicator for Your Terminal](https://giorgiosaud.io/notebook/claude-api-load-indicator-terminal/)
-- [Construyendo un Indicador de Carga de la API de Claude para tu Terminal](https://giorgiosaud.io/es/cuaderno/claude-api-load-indicator-terminal/)
+- [I Put Claude API Latency in My Terminal Prompt](https://giorgiosaud.io/notebook/claude-api-load-indicator-terminal/)
+- [Puse la latencia de la API de Claude en el prompt de mi terminal](https://giorgiosaud.io/es/cuaderno/claude-api-load-indicator-terminal/)
 - [Venezuela 2026: The &#39;Clean Install&#39; of a National Hardware](https://giorgiosaud.io/notebook/clean-install-venezuela/)
 - [Venezuela 2026: El &#39;Clean Install&#39; del Hardware Nacional](https://giorgiosaud.io/es/cuaderno/venezuela-instalacion-limpia/)
 - [Venezuela: Re-arquitecturando una Nación para la Inversión](https://giorgiosaud.io/es/cuaderno/venezuela-como-plataforma/)
@@ -123,11 +125,9 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [Re-plataformando Venezuela: La Perspectiva de un Arquitecto de Soluciones](https://giorgiosaud.io/es/cuaderno/my-venezuelan-vision/)
 - [Venezuela: Re-architecting a Nation for Global Investment](https://giorgiosaud.io/notebook/venezuela-as-a-platform/)
 - [Browser Native AI: Chrome&#39;s Summarizer API](https://giorgiosaud.io/notebook/browser-native-ai-chrome-summarizer/)
-- [Chrome Summarizer API 2026: Browser AI Goes Mainstream](https://giorgiosaud.io/notebook/chrome-summarizer-api-2026/)
-- [Container Queries 2026: Production-Ready Component Design](https://giorgiosaud.io/notebook/container-queries-2026/)
-- [CSS Anchor Positioning: The Future of UI Placement](https://giorgiosaud.io/notebook/css-anchor-positioning/)
-- [CSS Carousels 2026: Native Scroll Markers Finally Here](https://giorgiosaud.io/notebook/css-carousels-2026/)
-- [CSS Custom Properties 2026: @property Goes Mainstream](https://giorgiosaud.io/notebook/css-custom-properties-2026/)
+- [Chrome&#39;s Summarizer API in 2026: Production Patterns](https://giorgiosaud.io/notebook/chrome-summarizer-api-2026/)
+- [Container Queries in 2026: Style Queries and Named Containers](https://giorgiosaud.io/notebook/container-queries-2026/)
+- [CSS Anchor Positioning: Tooltips and Popovers Without JavaScript](https://giorgiosaud.io/notebook/css-anchor-positioning/)
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:END -->
 
 ## Medium blog posts
