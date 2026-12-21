@@ -78,6 +78,8 @@ I am a fullstack software engineer from Venezuela living in Chile
 
 ## Personal notes
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:START -->
+- [My 2027 Plan: Five Phases to Grow as an AI Solutions Architect, in Public](https://giorgiosaud.io/notebook/my-2027-plan/)
+- [Mi plan 2027: cinco fases para crecer como arquitecto de soluciones con IA, en público](https://giorgiosaud.io/es/cuaderno/my-2027-plan/)
 - [Node 26 and JSON.parse: When try/catch Doesn&#39;t Save You](https://giorgiosaud.io/notebook/node-26-json-parse-try-catch/)
 - [Node 26 y JSON.parse: cuando try/catch no te salva](https://giorgiosaud.io/es/cuaderno/node-26-json-parse-try-catch/)
 - [Four Levels and No @property: How the BPL Design System Wires Its Tokens](https://giorgiosaud.io/notebook/bpl-design-system-token-architecture/)
@@ -126,8 +128,6 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [Venezuela: Re-architecting a Nation for Global Investment](https://giorgiosaud.io/notebook/venezuela-as-a-platform/)
 - [Browser Native AI: Chrome&#39;s Summarizer API](https://giorgiosaud.io/notebook/browser-native-ai-chrome-summarizer/)
 - [Chrome&#39;s Summarizer API in 2026: Production Patterns](https://giorgiosaud.io/notebook/chrome-summarizer-api-2026/)
-- [Container Queries in 2026: Style Queries and Named Containers](https://giorgiosaud.io/notebook/container-queries-2026/)
-- [CSS Anchor Positioning: Tooltips and Popovers Without JavaScript](https://giorgiosaud.io/notebook/css-anchor-positioning/)
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:END -->
 
 ## Medium blog posts
