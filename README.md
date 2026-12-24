@@ -78,8 +78,10 @@ I am a fullstack software engineer from Venezuela living in Chile
 
 ## Personal notes
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:START -->
-- [My 2027 Plan: Five Phases to Grow as an AI Solutions Architect, in Public](https://giorgiosaud.io/notebook/my-2027-plan/)
-- [Mi plan 2027: cinco fases para crecer como arquitecto de soluciones con IA, en público](https://giorgiosaud.io/es/cuaderno/my-2027-plan/)
+- [Midnight and Brass: Why I Redesigned My Notebook &lpar;and Fired the Astronaut&rpar;](https://giorgiosaud.io/notebook/midnight-and-brass-notebook-redesign/)
+- [My 2027 Plan: From Solutions Architect to AI Architect, in Public](https://giorgiosaud.io/notebook/my-2027-plan/)
+- [Midnight and Brass: por qué rediseñé mi cuaderno &lpar;y despedí al astronauta&rpar;](https://giorgiosaud.io/es/cuaderno/midnight-and-brass-notebook-redesign/)
+- [Mi plan 2027: de arquitecto de soluciones a arquitecto de IA, en público](https://giorgiosaud.io/es/cuaderno/my-2027-plan/)
 - [Node 26 and JSON.parse: When try/catch Doesn&#39;t Save You](https://giorgiosaud.io/notebook/node-26-json-parse-try-catch/)
 - [Node 26 y JSON.parse: cuando try/catch no te salva](https://giorgiosaud.io/es/cuaderno/node-26-json-parse-try-catch/)
 - [Four Levels and No @property: How the BPL Design System Wires Its Tokens](https://giorgiosaud.io/notebook/bpl-design-system-token-architecture/)
@@ -126,8 +128,6 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [Re-platforming Venezuela: A Solution Architect&#39;s Perspective](https://giorgiosaud.io/notebook/my-venezuelan-vision/)
 - [Re-plataformando Venezuela: La Perspectiva de un Arquitecto de Soluciones](https://giorgiosaud.io/es/cuaderno/my-venezuelan-vision/)
 - [Venezuela: Re-architecting a Nation for Global Investment](https://giorgiosaud.io/notebook/venezuela-as-a-platform/)
-- [Browser Native AI: Chrome&#39;s Summarizer API](https://giorgiosaud.io/notebook/browser-native-ai-chrome-summarizer/)
-- [Chrome&#39;s Summarizer API in 2026: Production Patterns](https://giorgiosaud.io/notebook/chrome-summarizer-api-2026/)
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:END -->
 
 ## Medium blog posts
