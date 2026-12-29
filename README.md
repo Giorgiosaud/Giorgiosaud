@@ -78,6 +78,16 @@ I am a fullstack software engineer from Venezuela living in Chile
 
 ## Personal notes
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:START -->
+- [I Ran /doctor prompt-audit on My CLAUDE.md Files: No Shouting, Plenty of Stale Facts](https://giorgiosaud.io/notebook/doctor-prompt-audit-claude-md/)
+- [Human + AI: What Changed After the Redesign, and Who Did What](https://giorgiosaud.io/notebook/human-plus-ai-notebook-redesign/)
+- [Two parsers, one body: the LiteLLM bug that let the proxy&#39;s keys walk out](https://giorgiosaud.io/notebook/litellm-body-read-twice/)
+- [Every Implementation Note Now Has a Skill for Your Agent &lpar;and You Can Read It First&rpar;](https://giorgiosaud.io/notebook/skills-for-your-agent/)
+- [A Worker That Calls Claude Without Ever Seeing the API Key](https://giorgiosaud.io/notebook/worker-federated-credentials-anthropic/)
+- [Corrí /doctor prompt-audit en mis CLAUDE.md: cero gritos, varios datos viejos](https://giorgiosaud.io/es/cuaderno/doctor-prompt-audit-claude-md/)
+- [Humano + IA: qué cambió después del rediseño, y quién hizo qué](https://giorgiosaud.io/es/cuaderno/human-plus-ai-notebook-redesign/)
+- [Dos parsers, un body: el bug de LiteLLM que dejaba salir las keys del proxy](https://giorgiosaud.io/es/cuaderno/litellm-body-read-twice/)
+- [Cada nota de implementación ahora trae un skill para tu agente &lpar;y puedes leerlo antes&rpar;](https://giorgiosaud.io/es/cuaderno/skills-for-your-agent/)
+- [Un Worker que llama a Claude sin ver nunca la API key](https://giorgiosaud.io/es/cuaderno/worker-federated-credentials-anthropic/)
 - [Midnight and Brass: Why I Redesigned My Notebook &lpar;and Fired the Astronaut&rpar;](https://giorgiosaud.io/notebook/midnight-and-brass-notebook-redesign/)
 - [My 2027 Plan: From Solutions Architect to AI Architect, in Public](https://giorgiosaud.io/notebook/my-2027-plan/)
 - [Midnight and Brass: por qué rediseñé mi cuaderno &lpar;y despedí al astronauta&rpar;](https://giorgiosaud.io/es/cuaderno/midnight-and-brass-notebook-redesign/)
@@ -118,16 +128,6 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [bunx vitest vs vitest en scripts de Bun](https://giorgiosaud.io/es/cuaderno/bunx-vitest-vs-vitest-in-bun-scripts/)
 - [Cómo mockear astro:content en Vitest](https://giorgiosaud.io/es/cuaderno/how-to-mock-astro-content-in-vitest/)
 - [Por qué vi.stubEnv no funciona con import.meta.env.DEV](https://giorgiosaud.io/es/cuaderno/import-meta-env-dev-in-vitest/)
-- [I Put Claude API Latency in My Terminal Prompt](https://giorgiosaud.io/notebook/claude-api-load-indicator-terminal/)
-- [Puse la latencia de la API de Claude en el prompt de mi terminal](https://giorgiosaud.io/es/cuaderno/claude-api-load-indicator-terminal/)
-- [Venezuela 2026: The &#39;Clean Install&#39; of a National Hardware](https://giorgiosaud.io/notebook/clean-install-venezuela/)
-- [Venezuela 2026: El &#39;Clean Install&#39; del Hardware Nacional](https://giorgiosaud.io/es/cuaderno/venezuela-instalacion-limpia/)
-- [Venezuela: Re-arquitecturando una Nación para la Inversión](https://giorgiosaud.io/es/cuaderno/venezuela-como-plataforma/)
-- [The Planned Digital City: Puerto Ordaz as a Beta Test for Venezuela&#39;s Recovery](https://giorgiosaud.io/notebook/the-planned-city-of-the-future/)
-- [La Ciudad Digital Planificada: Puerto Ordaz como Beta Test para la Recuperación de Venezuela](https://giorgiosaud.io/es/cuaderno/the-planned-city-of-the-future/)
-- [Re-platforming Venezuela: A Solution Architect&#39;s Perspective](https://giorgiosaud.io/notebook/my-venezuelan-vision/)
-- [Re-plataformando Venezuela: La Perspectiva de un Arquitecto de Soluciones](https://giorgiosaud.io/es/cuaderno/my-venezuelan-vision/)
-- [Venezuela: Re-architecting a Nation for Global Investment](https://giorgiosaud.io/notebook/venezuela-as-a-platform/)
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:END -->
 
 ## Medium blog posts
