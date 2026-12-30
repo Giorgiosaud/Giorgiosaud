@@ -78,6 +78,8 @@ I am a fullstack software engineer from Venezuela living in Chile
 
 ## Personal notes
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:START -->
+- [My Site Calls an API That Needs a Login, and No Token Shows Up in Network](https://giorgiosaud.io/notebook/public-site-api-login-without-exposing-token/)
+- [Mi web pide datos a una API con login y en Network no sale ni un token](https://giorgiosaud.io/es/cuaderno/public-site-api-login-without-exposing-token/)
 - [I Ran /doctor prompt-audit on My CLAUDE.md Files: No Shouting, Plenty of Stale Facts](https://giorgiosaud.io/notebook/doctor-prompt-audit-claude-md/)
 - [Human + AI: What Changed After the Redesign, and Who Did What](https://giorgiosaud.io/notebook/human-plus-ai-notebook-redesign/)
 - [Two parsers, one body: the LiteLLM bug that let the proxy&#39;s keys walk out](https://giorgiosaud.io/notebook/litellm-body-read-twice/)
@@ -126,8 +128,6 @@ I am a fullstack software engineer from Venezuela living in Chile
 - [How to Mock astro:content in Vitest](https://giorgiosaud.io/notebook/how-to-mock-astro-content-in-vitest/)
 - [Why vi.stubEnv Doesn&#39;t Work for import.meta.env.DEV](https://giorgiosaud.io/notebook/import-meta-env-dev-in-vitest/)
 - [bunx vitest vs vitest en scripts de Bun](https://giorgiosaud.io/es/cuaderno/bunx-vitest-vs-vitest-in-bun-scripts/)
-- [Cómo mockear astro:content en Vitest](https://giorgiosaud.io/es/cuaderno/how-to-mock-astro-content-in-vitest/)
-- [Por qué vi.stubEnv no funciona con import.meta.env.DEV](https://giorgiosaud.io/es/cuaderno/import-meta-env-dev-in-vitest/)
 <!-- PERSONAL-NOTEBOOK-NOTE-LIST:END -->
 
 ## Medium blog posts
